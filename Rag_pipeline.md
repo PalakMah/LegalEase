@@ -1,4 +1,4 @@
-# LegalEase RAG Pipeline
+# LegalEase - RAG Pipeline
 
 Document-grounded question answering for LegalEase. Uploaded contracts are parsed, split into clause-aware chunks, indexed for hybrid (keyword + semantic) search, and retrieved at question time so the LLM answers from the document itself, with citations.
 
