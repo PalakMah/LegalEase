@@ -1,4 +1,4 @@
-# ⚖️ LegalEase ⚖️
+# LegalEase 
 
 
 <p align="center">
